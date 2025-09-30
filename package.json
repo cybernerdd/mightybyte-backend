@@ -1,0 +1,29 @@
+{
+  "name": "mightybyte-url-shortener",
+  "version": "1.0.0",
+  "description": "URL shortener service with WebSocket communication",
+  "main": "src/server/server.js",
+  "scripts": {
+    "start": "node src/server/server.js",
+    "dev": "nodemon src/server/server.js",
+    "test": "node src/test/test.js",
+    "demo": "node examples/demo.js",
+    "websocket-test": "node examples/websocket-test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "url-shortener",
+    "websocket",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT"
+}
